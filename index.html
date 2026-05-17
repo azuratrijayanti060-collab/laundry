@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Laundry Bright</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+
+</head>
+
+
+<body>
+
+<div class="sidebar">
+
+<h2>🧺 LaundryBright</h2>
+
+<ul>
+
+<li onclick="showPage('dashboard')">
+<i class="fa fa-home"></i> Dashboard
+</li>
+
+<li onclick="showPage('pesanan')">
+<i class="fa fa-box"></i> Pesanan
+</li>
+
+<li onclick="showPage('bayar')">
+<i class="fa fa-wallet"></i> Pembayaran
+</li>
+
+<li onclick="showPage('laporan')">
+<i class="fa fa-chart-line"></i> Laporan
+</li>
+
+<li onclick="showPage('maps')">
+<i class="fa fa-map"></i> Maps
+</li>
+
+</ul>
+
+</div>
+
+
+
+<div class="main">
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="page">
+
+<div class="banner">
+
+<div>
+
+<h1>Selamat Datang Admin</h1>
+
+<p>Kelola laundry lebih cepat & modern</p>
+
+<button onclick="showPage('pesanan')">
+
+Tambah Pesanan
+
+</button>
+
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/2933/2933825.png">
+
+</div>
+
+
+
+<div class="cards">
+
+<div class="card biru">
+
+120<br>Pelanggan
+
+</div>
+
+<div class="card kuning">
+
+35<br>Pesanan
+
+</div>
+
+<div class="card hijau">
+
+Rp 4jt<br>Pendapatan
+
+</div>
+
+<div class="card pink">
+
+15<br>Selesai
+
+</div>
+
+</div>
+
+
+
+<div class="activity">
+
+<h2>Aktivitas</h2>
+
+<p>✔ Pesanan baru masuk</p>
+<p>✔ Pembayaran QRIS diterima</p>
+<p>✔ Laundry selesai</p>
+
+</div>
+
+</section>
+
+
+
+<!-- PESANAN -->
+
+<section id="pesanan"
+class="page hide">
+
+<button onclick="openPopup()">
+
++ Tambah
+
+</button>
+
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Nama</th>
+<th>Layanan</th>
+<th>Status</th>
+<th>Bayar</th>
+
+</tr>
+
+</thead>
+
+<tbody id="data">
+
+</tbody>
+
+</table>
+
+
+<h3>Barcode Invoice</h3>
+
+<svg id="barcode"></svg>
+
+</section>
+
+
+
+<!-- PEMBAYARAN -->
+
+<section id="bayar"
+class="page hide">
+
+<div class="payment">
+
+<div>💳 QRIS</div>
+
+<div>💵 Cash</div>
+
+<div>🏦 Transfer</div>
+
+<div>📱 E-Wallet</div>
+
+</div>
+
+</section>
+
+
+
+<!-- LAPORAN -->
+
+<section id="laporan"
+class="page hide">
+
+<table>
+
+<tr>
+
+<th>Bulan</th>
+<th>Pendapatan</th>
+
+</tr>
+
+<tr>
+
+<td>Jan</td>
+<td>4 jt</td>
+
+</tr>
+
+<tr>
+
+<td>Feb</td>
+<td>6 jt</td>
+
+</tr>
+
+</table>
+
+
+<canvas id="grafik">
+
+</canvas>
+
+</section>
+
+
+
+<!-- MAPS -->
+
+<section id="maps"
+class="page hide">
+
+<iframe
+src="https://maps.google.com/maps?q=medan&t=&z=13&ie=UTF8&iwloc=&output=embed">
+
+</iframe>
+
+</section>
+
+</div>
+
+
+
+<!-- POPUP -->
+
+<div id="popup"
+class="popup">
+
+<div class="form">
+
+<input
+id="nama"
+
+placeholder="Nama pelanggan">
+
+
+<select id="layanan">
+
+<option>Express</option>
+<option>Kiloan</option>
+<option>Setrika</option>
+
+</select>
+
+
+<select id="metode">
+
+<option>Cash</option>
+<option>QRIS</option>
+<option>Transfer</option>
+
+</select>
+
+
+<button onclick="tambah()">
+
+Simpan
+
+</button>
+
+</div>
+
+</div>
+
+
+<script src="script.js">
+
+</script>
+
+</body>
+</html>

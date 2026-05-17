@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>Laundry Bright</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+linear-gradient(
+135deg,
+#8fd7ff,
+#fff59d);
+}
+
+
+.container{
+
+width:950px;
+height:560px;
+
+background:white;
+
+display:flex;
+
+border-radius:30px;
+
+overflow:hidden;
+
+box-shadow:
+0 0 30px rgba(
+0,0,0,.15);
+
+}
+
+
+/* kiri */
+
+.left{
+
+width:40%;
+
+background:
+linear-gradient(
+135deg,
+#42a5ff,
+#6c63ff);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+}
+
+
+.left img{
+
+width:180px;
+
+margin-bottom:20px;
+
+}
+
+
+
+/* kanan */
+
+.right{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+
+.form{
+
+width:320px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+
+
+.input{
+
+background:#f5f5f5;
+
+padding:15px;
+
+border-radius:12px;
+
+display:flex;
+
+gap:10px;
+
+align-items:center;
+
+}
+
+
+
+input{
+
+border:none;
+
+background:none;
+
+outline:none;
+
+width:100%;
+
+}
+
+
+
+button{
+
+padding:15px;
+
+background:#ff9800;
+
+border:none;
+
+color:white;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-size:17px;
+
+}
+
+
+
+.hide{
+
+display:none;
+
+}
+
+
+.bottom{
+
+text-align:center;
+
+}
+
+
+span{
+
+color:#2196f3;
+
+cursor:pointer;
+
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+<div class="container">
+
+
+<div class="left">
+
+<img src=
+"https://cdn-icons-png.flaticon.com/512/2933/2933825.png">
+
+<h1>
+
+Laundry Bright
+
+</h1>
+
+<p>
+
+Cepat • Bersih • Wangi
+
+</p>
+
+</div>
+
+
+
+
+<div class="right">
+
+
+<!-- LOGIN -->
+
+<div id="loginBox"
+
+class="form">
+
+<h2>Login</h2>
+
+
+<div class="input">
+
+<i class="fa fa-envelope"></i>
+
+<input
+id="email"
+
+placeholder="Email">
+
+</div>
+
+
+
+<div class="input">
+
+<i class="fa fa-lock"></i>
+
+<input
+id="pass"
+
+type="password"
+
+placeholder="Password">
+
+</div>
+
+
+
+<button onclick=
+"login()">
+
+Masuk
+
+</button>
+
+
+
+<p class="bottom">
+
+Belum punya akun?
+
+<span onclick=
+"showRegister()">
+
+Register
+
+</span>
+
+</p>
+
+</div>
+
+
+
+
+
+<!-- REGISTER -->
+
+<div id="registerBox"
+
+class="form hide">
+
+<h2>Register</h2>
+
+
+
+<div class="input">
+
+<input
+placeholder=
+"Nama Lengkap">
+
+</div>
+
+
+
+<div class="input">
+
+<input
+placeholder=
+"Email">
+
+</div>
+
+
+
+<div class="input">
+
+<input
+type="password"
+
+placeholder=
+"Password">
+
+</div>
+
+
+
+<div class="input">
+
+<input
+type="password"
+
+placeholder=
+"Konfirmasi Password">
+
+</div>
+
+
+
+<button onclick=
+"daftar()">
+
+Daftar
+
+</button>
+
+
+
+<p class="bottom">
+
+Sudah punya akun?
+
+<span onclick=
+"showLogin()">
+
+Login
+
+</span>
+
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+function showRegister(){
+
+document
+.getElementById(
+"loginBox")
+
+.classList.add(
+"hide");
+
+document
+.getElementById(
+"registerBox")
+
+.classList.remove(
+"hide");
+
+}
+
+
+
+function showLogin(){
+
+document
+.getElementById(
+"registerBox")
+
+.classList.add(
+"hide");
+
+document
+.getElementById(
+"loginBox")
+
+.classList.remove(
+"hide");
+
+}
+
+
+
+/* tombol daftar */
+
+function daftar(){
+
+alert(
+"Registrasi berhasil");
+
+showLogin();
+
+}
+
+
+
+/* tombol login */
+
+function login(){
+
+window.location=
+"index.html";
+
+}
+
+</script>
+
+
+</body>
+</html>
